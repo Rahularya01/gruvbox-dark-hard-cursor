@@ -1,0 +1,36 @@
+{
+  "name": "gruvbox-dark-hard",
+  "displayName": "Gruvbox Dark Hard (Cursor Optimized)",
+  "description": "Gruvbox Dark Hard built like GitHub Dark Default: lean token rules, no selection.background (avoids Cursor renderer lag).",
+  "version": "1.0.1",
+  "publisher": "rahularya",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "gruvbox",
+    "dark",
+    "cursor"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahularya01/gruvbox-dark-hard-cursor"
+  },
+  "bugs": {
+    "url": "https://github.com/Rahularya01/gruvbox-dark-hard-cursor/issues"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Gruvbox Dark Hard",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gruvbox-dark-hard.json"
+      }
+    ]
+  }
+}
